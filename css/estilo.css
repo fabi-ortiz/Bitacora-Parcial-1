@@ -1,0 +1,182 @@
+header {
+  background: rgba(0, 0, 0, 0.9);
+  width: 100%;
+  height: auto;
+  position: fixed;
+  z-index: 100;
+  top: 0;
+  left: 0;
+}
+
+body {
+  margin: 0;
+  padding-top: 50px;
+  /* espacio para que no tape el header */
+}
+
+nav {
+  background-color: var(--tit);
+  color: aliceblue;
+  padding: 20px;
+  position: sticky;
+  overflow: hidden;
+  top: 0;
+}
+
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: var(--tamaño);
+}
+
+nav ul li {
+  display: inline;
+  margin: 10px;
+  font-family: Arial, sans-serif;
+  font-size: var(--tamaño);
+}
+
+nav ul li a {
+  padding: 20px;
+  color: black;
+  text-decoration: none;
+}
+
+nav ul li:hover {
+  background-color: #af8e68f5;
+}
+
+/* --- sección principal --- */
+section {
+
+  display: block;
+  width: auto;
+  height: auto;
+  background-image: url(https://i.pinimg.com/564x/61/1c/e9/611ce959681e3a4fc2164543e7c43491.jpg);
+
+}
+
+.contenedor {
+  width: 70%;
+  height: auto;
+  background-color: var(--cont);
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* --- imágenes --- */
+.imgs-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.imgs-container img {
+  width: 400px;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+
+
+
+/* propiedades registradas */
+@property --cont {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #f0e9e1dc;
+}
+
+@property --tit {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #ecd6bcf5;
+}
+
+@property --tamaño {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 20px;
+}
+
+.mascara {
+  mask-image: url(https://images.vexels.com/media/users/3/137348/isolated/preview/d013234b1e19f27654623297d46e06e5-minimalismo-del-logo-del-corazon-negro.png);
+  mask-repeat: no-repeat;
+}
+
+@media (max-width: 700px) {
+  nav ul {
+    text-align: center;
+  }
+
+  nav ul li {
+    display: block;
+    margin: 10px;
+  }
+}
+
+/* --- botón de inicio --- */
+.inicio-btn {
+  width: 200px;
+  padding: 10px 15px;
+  background-color: #997C5F;
+  font-family: "Caveat", cursive;
+  color: aliceblue;
+  border-radius: 10px;
+  position: fixed;
+  right: -90px;
+  bottom: 50px;
+  transition: right 0.3s ease;
+}
+
+
+.inicio-btn a {
+  color: white;
+  text-decoration: none;
+}
+
+.inicio-btn:hover {
+  right: -10px;
+}
+h1 {
+  font-size: 2em;
+  text-align: center;
+  background-color: var(--tit);
+  margin: 0;
+  padding: 10px;
+}
+p {
+  font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+
+h2 h3 li {
+  font-family: "Merriweather", serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+footer {
+  width: auto;
+  height: auto;
+  text-align: center; 
+  padding: 20px;
+  background-color: var(--tit); 
+}
+
+footer img {
+  max-width: 100%;   
+  height: auto;      
+}

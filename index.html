@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bitácora 1</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+
+<body>
+    <main>
+        <header>
+            <nav>
+                <ul>
+                    <li><a href="#1">Semana 1</a></li>
+                    <li><a href="#2">Semana 2</a></li>
+                    <li><a href="#34">Semana 3 y 4</a></li>
+                    <li><a href="#5">Semana 5</a></li>
+
+                </ul>
+            </nav>
+        </header>
+
+        <section>
+            <div class="contenedor">
+                <h1>Bitácora Parcial 1 </h1>
+
+                <h2 id="1">Página web</h2>
+                <p>
+                    Es un documento digital accesible en internet que contiene texto, imágenes y otros elementos
+                    interactivos,
+                    y que se visualiza mediante un navegador.
+                </p>
+
+                <h2>Sitio web</h2>
+                <p>
+                    Conjunto de páginas web relacionadas que se encuentran bajo un mismo nombre de dominio.
+                </p>
+
+                <h2>.COM</h2>
+                <p>Dominio que significa "comercial".</p>
+
+                <h2>Elementos web</h2>
+                <ul>
+                    <li>header, nav</li>
+                    <li>body, head, footer</li>
+                    <li>Barra de navegación</li>
+                    <li>Menú</li>
+                    <li>Copy</li>
+                </ul>
+
+                <h2>Diagrama de flujo</h2>
+                <p>Representación gráfica de un proceso, mostrando los pasos secuenciales mediante símbolos y flechas.
+                </p>
+
+                <h2>UX</h2>
+                <p>Es cómo se siente una persona al interactuar con un producto, servicio o sistema.</p>
+
+                <h2>Prototipado</h2>
+                <p>Es como crear un boceto o una versión preliminar de una página web antes de desarrollarla
+                    completamente.</p>
+
+                <div class="imgs-container" id="2">
+                    <div>
+                        <h2>Trabajo en equipo de temas previos</h2>
+                        <picture>
+                            <source media="(min-width:900px )" srcset="">
+                        </picture>
+                        <img src="img/Temas previos.png" alt="Temas previos">
+                    </div>
+
+                    <div>
+                        <h2>DOM explicación</h2>
+                        <img src="img/Dom.png" alt="Explicación del DOM">
+                    </div>
+                </div>
+
+                <h2 id="34">Semana 3 y 4</h2>
+                <p>
+                    <b>Viewport:</b> Es el área de visualización en el celular. <br><br>
+                    <b>Plática de IA:</b> El día miércoles 20 de agosto, la conferencia a la que asistí no contaba con
+                    buen
+                    equipo de sonido y, con tanta gente hablando, menos se escuchaba. Pero por lo que alcancé a leer en
+                    las
+                    diapositivas hablaban sobre la historia de la IA.
+                </p>
+
+                <ul>
+                    <li>En 1943, Warren McCulloch y Walter Pitts publicaron un artículo donde propusieron un modelo de
+                        neuronas artificiales.</li>
+                    <li>En 1953, Allen Newell y Herbert Simon crearon el “Logic Theorist”.</li>
+                    <li>Entre 1964 y 1966 surgió Eliza, el primer programa que simulaba una conversación simple.</li>
+                    <li>En los años 80 se popularizaron los sistemas expertos.</li>
+                    <li>Japón financió el proyecto de la “quinta generación”.</li>
+                    <li>John Hopfield y David Rumelhart impulsaron el interés en las redes neuronales.</li>
+                </ul>
+
+                <p>
+                    <b>NETtalk:</b> fue un programa desarrollado para aprender a pronunciar texto en inglés. <br>
+                    En 1983, Geoffrey Hinton inventó junto a Terrence Sejnowski las máquinas de Boltzmann.
+                    Estas se volvieron importantes para clasificar y generar imágenes.
+                    <br><br>
+                    Casi desde sus orígenes, la IA ha generado miedo, no solo entre el público en general, sino también
+                    entre expertos. El mayor temor es que los algoritmos se salgan de control, aunque la mayoría de
+                    estos
+                    miedos son infundados. Aun así, siempre hay riesgos asociados a nuevas tecnologías.
+                </p>
+                <p>
+                <h2>Unidades de medida</h2>
+
+
+                <h3>Unidades Estáticas (Absolutas)</h3>
+
+                Estas unidades definen un tamaño fijo e inalterable. <br>
+                <li>px (píxeles): La unidad más usada en la web, representando un punto físico en la pantalla. </li>
+                <li>cm (centímetros): Centímetros absolutos. </li>
+                <li>mm (milímetros): Milímetros absolutos. </li>
+                <li>in (pulgadas): Pulgadas absolutas. 1 pulgada = 2.54 cm = 96 px. </li>
+                <li>pt (puntos): 1/72 de una pulgada. </li>
+                <li>pc (picas): 1/6 de una pulgada. </li>
+
+                <h3>Unidades Relativas</h3>
+                Se calculan en base a otro valor, lo que las hace flexibles y adaptables a diferentes
+                dispositivos y contenidos.
+                <li> % (Porcentaje): Relativo al tamaño del elemento padre. 50% significa la mitad del tamaño del
+                    padre.</li>
+                <li> em: Relativo al tamaño de la fuente del propio elemento (padre).</li>
+                <li>rem (root em): Relativo al tamaño de la fuente del elemento raíz (<-html->), lo que
+                        proporciona un control más consistente.</li>
+                <li> vw (Viewport Width): Un porcentaje del ancho de la ventana gráfica (viewport) del navegador.</li>
+                <li>vh (Viewport Height): Un porcentaje de la altura de la ventana gráfica del navegador.</li>
+                <li> ch: Relativo al ancho del carácter "0" de la fuente actual.</li>
+                <li>ex: Relativo a la altura del carácter "x" minúscula de la fuente actua</li>
+                </p>
+
+                <h2>CSS – Variables personalizadas</h2>
+                <p>
+                    Para poder cambiar nombres de colores y medidas en CSS se usa la palabra <br>
+                    " @property --maria {
+                    syntax: "<color>";
+                        inherits: true;
+                        initial-value: #ED217C;
+                        } <br>
+
+                        @property --tamaño{
+                        syntax: "<length>";
+                            inherits: false;
+                            initial-value: 50px;
+                            }
+                </p>
+                <p>
+                <h2>Mascara imagen</h2>
+                Se necesitan dos imagenes, una en jpg y la otra deberia ser completamente negra para poder realizar <br>
+                la mascara, en css se pone el nombr del div y se pone la imaen negra y que no se repita con la etiqueta
+                mask-repeat</p>
+                <div class="mascara">
+                    <img src="https://i.pinimg.com/736x/a8/1d/91/a81d9130befac98a0f53405bced49ccd.jpg" width="500px"
+                        height="auto" alt="Img de hamster">
+                </div>
+
+                <p>
+                <h2 id="5">Semana 5 </h2>
+
+                <h3>Animaciones </h3>
+                <h4>color animation</h4>
+                Qué es: Aunque no es una propiedad de animación en sí, puedes animar el color de elementos (como
+                color,background-color, border-color) usando @keyframes
+                <h3>animation-delay</h3>
+                Qué es: Define cuánto tiempo esperar antes de que comience la animación.
+                <h3>animation-timing-function</h3>
+                Qué es: Controla la velocidad de la animación en diferentes puntos (aceleración,
+                desaceleración). <br>
+
+                Valores comunes:
+
+                <li> <b>ease</b> (por defecto)</li>
+
+                <li> <b>linear</li>
+
+                <li>ease-in</li>
+
+                <li> ease-out</li>
+
+                <li> ease-in-out</b></li>
+
+                <li> <b>cubic-bezier</b>(x1, y1, x2, y2) para curvas personalizadas</li>
+
+                <li>
+                    <h3>animation-direction</h3>
+                    Qué es: Define si la animación se reproduce en orden normal, reverso o alterna. <br>
+
+                    Valores:
+                    <b>
+                <li> normal</li>
+
+                <li> reverse</li>
+
+                <li>alternate</li>
+
+                <li>alternate-reverse</li></b>
+
+                <h3>animation-fill-mode</h3>
+                Qué es: Determina cómo se aplica el estilo antes y después de que la animación se ejecute. <br>
+
+                Valores:
+
+                <li> <b>none</b> (por defecto)</li>
+
+                <li> <b>forwards</b> (mantiene el estilo final)</li>
+
+                <li> <b>backwards</b> (aplica el estilo inicial antes de comenzar)</li>
+
+                <li><b>both</b> (combina forwards y backwards)</li>
+                </p>
+                <p>
+                <h2>Etiqueta picture y sorce media</h2>
+                Con la etiqueta sorce media se puede cambiar la imagen dependidiendo el tamaño de la ventana o pixeles
+                de la pantalla. <br><br>
+                <picture>
+                    <source media="(min-width: 900px)"
+                        srcset="https://m.media-amazon.com/images/I/81tagWqwXWL._UF1000,1000_QL80_.jpg">
+                    <source media="(min-width: 600px)"
+                        srcset=https://i.pinimg.com/736x/7b/57/9f/7b579f9a1d1b325c0cc0c65c30b41a17.jpg>
+                    <img src="https://polvora.com.mx/wp-content/uploads/2022/10/maneskin-1024x683.jpg"
+                        alt="banner de sitio" style="width: 400px; height: auto;">
+                </picture>
+                </p>
+                <p>
+                <h2>Tema IA, propuesta para mejorar las conferencias de la IA</h2>
+                Problemas destacados :
+                <li> Mucha gente</li>
+                <li> Mal sonido</li>
+                <li>Pantallas muy pequeñas</li>
+                Para poder resolver esos problemas, lo primero seria haber utilizado pantallas led de gran formato, o en
+                su defecto varias pantallas por todo el lugar. <br>
+                Tambien mejorar el audio, con bocinas distribuidas por el lugar y usar un microfono de diadema para
+                evitar el eco. <br>
+                Para el problema de exceso de gente se pudo haber hecho un registro de asitencia un dia antes para no se
+                <br>
+                llenara tanto el lugar y ya los que no alcanzaran lugar vieran las conferencias desde la escuela en los
+                espacios <br>
+                de estudio o desde sus telefonos <br>
+                </p>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <img src="img/footer.jpg" alt="recuadro de datos">
+    </footer>
+    <div class="inicio-btn">
+        <a href="#top">Ir al inicio</a>
+    </div>
+</body>
+
+</html>
